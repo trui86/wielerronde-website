@@ -19,3 +19,7 @@ jobs:
           chmod 600 ~/.ssh/id_ed25519
           ssh-keyscan github.com >> ~/.ssh/known_hosts
           git push --force git@github.com:WV-Giessen/wielerronde-website-mirror.git "HEAD:${{ github.ref }}"
+          jobs:
+  mirror:
+    if: github.repository == 'trui86/wielerronde-website'
+    runs-on: ubuntu-latest
