@@ -57,3 +57,5 @@ WAT ER NOG MOET GEBEUREN
 - Foto's toevoegen; de blauwe vlakken zijn plaatshouders
 - Kaart van het parcours toevoegen
 - Controleren of info@wielerrondegiessen.nl het juiste adres is
+
+kleine test
