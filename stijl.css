@@ -18,7 +18,7 @@
   --diep:#071D33;--nacht:#04121E;--blok:#182A3A;--blok-hover:#203546;color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(90px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--papier);color:var(--inkt);font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden}
 h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;letter-spacing:.005em;margin:0}
 p{margin:0 0 1em}
@@ -28,8 +28,7 @@ img{max-width:100%}
 :focus-visible{outline:3px solid var(--oranje);outline-offset:3px}
 
 /* ---------- vaste balk bovenaan ---------- */
-.nav{position:sticky;top:0;z-index:50;background:var(--papier);color:var(--inkt);
-  border-bottom:1px solid var(--lijn)}
+.nav{background:var(--papier);color:var(--inkt);border-bottom:1px solid var(--lijn)}
 .nav .binnen{display:flex;align-items:center;gap:12px;width:min(1120px,100% - 40px);
   margin-inline:auto;padding:13px 0}
 .nav .navrij{flex:1 1 auto;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
@@ -323,12 +322,3 @@ footer a{color:#fff}
   border-left:3px solid var(--oranje);border-bottom:3px solid var(--oranje);transform:rotate(-45deg)}
 @media(min-width:860px){.pakketten{grid-template-columns:repeat(3,1fr)}}
 .sponsorlink{margin-top:26px}
-
-
-/* ---------- paginabalk op de losse pagina's ---------- */
-.paginabalk{background:var(--groen);padding:14px 0}
-.paginabalk .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.paginabalk .thuis{display:flex;align-items:center;margin-right:auto}
-.paginabalk .thuis img{height:46px;width:auto;display:block}
-.paginabalk .paginaknop{box-shadow:none}
-@media(max-width:620px){.paginabalk .thuis img{height:38px}}
