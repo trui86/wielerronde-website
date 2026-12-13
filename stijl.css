@@ -61,7 +61,7 @@ img{max-width:100%}
 .hero-foto::after{content:"";position:absolute;inset:0;
   background:linear-gradient(to bottom,rgba(6,24,40,0) 40%,rgba(6,24,40,.55) 100%)}
 /* groene band met patroon, lost naar rechts op in de foto */
-.groeneband{position:absolute;left:0;right:0;top:0;z-index:3;
+.groeneband{position:absolute;left:0;right:0;top:0;z-index:1;
   height:clamp(64px,10vw,100px);display:flex;align-items:center;
   background:
     repeating-linear-gradient(118deg,rgba(198,226,201,.20) 0 3px,transparent 3px 15px),
@@ -100,7 +100,7 @@ img{max-width:100%}
   background-color:var(--groen);
   background-image:repeating-linear-gradient(118deg,rgba(198,226,201,.14) 0 4px,transparent 4px 26px);
   clip-path:polygon(0 46px,100% 0,100% 100%,0 100%)}
-.infobalk .wrap{display:flex;flex-direction:column;align-items:center;gap:0;padding:48px 0 30px}
+.infobalk .wrap{display:flex;flex-direction:column;align-items:center;gap:0;padding:24px 0 8px}
 .infobalk .teller{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 4px}
 .infobalk .teller .label{font-weight:600;font-size:16px;color:var(--groen-zacht);margin-right:14px}
 .infobalk .teller b{font-family:var(--display);font-weight:400;font-size:clamp(30px,7vw,46px);line-height:1}
