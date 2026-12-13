@@ -61,15 +61,14 @@ img{max-width:100%}
 .hero-foto::after{content:"";position:absolute;inset:0;
   background:linear-gradient(to bottom,rgba(6,24,40,0) 40%,rgba(6,24,40,.55) 100%)}
 /* groene band met patroon, lost naar rechts op in de foto */
-.groeneband{position:absolute;left:0;right:0;top:0;z-index:1;pointer-events:none;
-  height:clamp(64px,10vw,100px);
+.groeneband{position:absolute;left:0;right:0;top:0;z-index:1;
+  height:clamp(64px,10vw,100px);display:flex;align-items:center;
   background:
     repeating-linear-gradient(118deg,rgba(198,226,201,.20) 0 3px,transparent 3px 15px),
     repeating-linear-gradient(118deg,rgba(198,226,201,.30) 0 7px,transparent 7px 90px),
     var(--groen);
-  clip-path:polygon(0 0,100% 0,100% calc(100% - 42%),0 100%);
-  -webkit-mask-image:linear-gradient(90deg,#000 0,#000 40%,transparent 98%);
-          mask-image:linear-gradient(90deg,#000 0,#000 40%,transparent 98%)}
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 42%),0 100%)}
+.groeneband .editieregel{width:min(1120px,100% - 40px);margin-inline:auto;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.3)}
 .paginaknoppen{position:absolute;z-index:3;top:16px;left:0;right:0;
   display:flex;justify-content:flex-end;flex-wrap:wrap;gap:10px}
 .paginaknop{background:#fff;color:var(--diep);text-decoration:none;font-weight:600;font-size:15px;
@@ -87,6 +86,8 @@ img{max-width:100%}
 @media(max-width:1000px){
   .paginaknoppen{justify-content:flex-start}
   .hero-in{padding:100px 0 50px}
+  .groeneband{align-items:flex-end}
+  .groeneband .editieregel{padding-bottom:12px}
 }
 @media(max-width:620px){
   .hero-in{padding:98px 0 42px}
@@ -98,15 +99,13 @@ img{max-width:100%}
   background-color:var(--groen);
   background-image:repeating-linear-gradient(118deg,rgba(198,226,201,.14) 0 4px,transparent 4px 26px);
   clip-path:polygon(0 46px,100% 0,100% 100%,0 100%)}
-.infobalk .wrap{display:flex;flex-direction:column;align-items:center;gap:0;padding:26px 0 18px}
+.infobalk .wrap{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:22px 0}
 .infobalk .teller{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 4px}
 .infobalk .teller .label{font-weight:600;font-size:16px;color:var(--groen-zacht);margin-right:14px}
 .infobalk .teller b{font-family:var(--display);font-weight:400;font-size:clamp(30px,7vw,46px);line-height:1}
 .infobalk .teller .eenheid{font-size:16px;color:var(--groen-zacht);margin:0 22px 0 5px}
-.wanneer{color:#141414;text-align:center;font-weight:600;font-size:clamp(15px,3.4vw,20px);margin:0;padding:22px 16px 4px}
-@media(min-width:820px){
-  .infobalk .wrap{padding-top:30px}
-}
+.wanneer{color:#141414;text-align:center;font-weight:600;font-size:clamp(15px,3.4vw,20px);margin:0;padding:22px 16px 0}
+.wanneer + section{padding-top:22px}
 
 .partner{display:flex;align-items:center;gap:12px;margin:30px 0 0;font-size:13px;font-weight:700;
   letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.75)}
