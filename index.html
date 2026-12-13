@@ -356,10 +356,11 @@ function toon(inhoud){
     ? blokken(inhoud.weten)
     : `<div class="leeg">Nog geen blokken ingevuld.</div>`;
 
-  /* nieuws */
-  $("nieuwsLijst").innerHTML = inhoud.nieuws.length
-    ? inhoud.nieuws.map((n, i) => {
-        const heen = n.link || (n.tekst ? "nieuws.html?b=" + encodeURIComponent(n.slug || i) : "");
+  /* nieuws: alleen berichten die zichtbaar zijn op de hoofdpagina */
+  const zichtbaarNieuws = inhoud.nieuws.filter(n => n.zichtbaar !== false);
+  $("nieuwsLijst").innerHTML = zichtbaarNieuws.length
+    ? zichtbaarNieuws.map(n => {
+        const heen = n.link || (n.tekst ? "nieuws.html?b=" + encodeURIComponent(n.slug || inhoud.nieuws.indexOf(n)) : "");
         return `
         <a class="bericht" href="${heen || "#"}"${heen ? "" : ' aria-disabled="true"'}>
           <span class="omlijsting">${n.beeld

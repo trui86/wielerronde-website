@@ -132,12 +132,29 @@ content:
           - name: titel
             label: Kop
             type: string
+          - name: slug
+            label: Webadres
+            type: string
+            description: "Korte naam zonder spaties, bijvoorbeeld: nieuwe-website. Wordt gebruikt voor de link naar het artikel."
+          - name: samenvatting
+            label: Samenvatting
+            type: text
+            description: "Korte tekst die op de hoofdpagina en in het overzicht staat."
+          - name: tekst
+            label: Volledig bericht
+            type: text
+            description: "De tekst van het artikel op de nieuwspagina. Laat leeg voor een kort bericht zonder artikel."
           - name: beeld
             label: Afbeelding
             type: image
           - name: link
             label: Link (optioneel)
             type: string
+          - name: zichtbaar
+            label: Op de hoofdpagina tonen
+            type: boolean
+            default: true
+            description: "Zet uit als het bericht alleen op de nieuwspagina leesbaar moet zijn."
 
   - name: instagram
     label: Instagram
